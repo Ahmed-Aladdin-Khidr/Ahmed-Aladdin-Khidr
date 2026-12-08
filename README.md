@@ -17,6 +17,23 @@ I focus on clean architecture, maintainable code, and delivery that holds up in 
 
 ---
 
+## Live projects
+
+| Project | What it is | Business idea |
+|---|---|---|
+| [Aladdin Secure](https://secure.aladdinpop.com/?utm_source=github&utm_medium=readme&utm_campaign=wp-secure) ([code](https://github.com/Ahmed-Aladdin-Khidr/wp-secure)) | WordPress security site with a free public scanner | Free scan, paid hardening and care plans |
+| [BookWell](https://booking.aladdinpop.com/?utm_source=github&utm_medium=readme&utm_campaign=booking) ([code](https://github.com/Ahmed-Aladdin-Khidr/bookwell)) | WordPress appointment booking plugin, live demo | Booking for small service businesses; custom plugin work |
+| [Bloom &amp; Root](https://bloom.aladdinpop.com/?utm_source=github&utm_medium=readme&utm_campaign=bloom) | WooCommerce shop demo | Shop builds for small local brands |
+| [WP Speed &amp; Security](https://github.com/Ahmed-Aladdin-Khidr/wp-speed-security) | Plugin: safe speed + security switches, one-screen audit | Free plugin that leads to tuning and audits |
+| [Market Pulse](https://github.com/Ahmed-Aladdin-Khidr/market-pulse) | Live market dashboard (WebSocket, 60 fps) | Real-time dashboard front-end work |
+| [Contact API](https://github.com/Ahmed-Aladdin-Khidr/aladdin-contact) | One Cloudflare Worker contact endpoint for all sites | Shared lead capture for every project |
+
+**Services:** WordPress development (custom themes/plugins, WooCommerce, multisite/WPML), performance, security hardening, maintenance, AI-assisted full-stack.
+
+**Hire me / contact:** [aladdinpop.com](https://aladdinpop.com/?utm_source=github&utm_medium=readme&utm_campaign=portfolio) · [LinkedIn](https://www.linkedin.com/in/ahmed-aladdin-3b52a81ab/)
+
+---
+
 ## 🛠 Tech Stack
 
 <table>
